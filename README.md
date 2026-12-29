@@ -23,5 +23,7 @@ Note: results vary slightly between runs (random init, replay sampling). The tab
 
 ## Contents
 - `FYP_IDS_CL.ipynb`: full pipeline (data, model, EWC, replay, 4 scenarios, charts)
-- `dashboard/index.html`: results dashboard with before/after demo
-- `results/`: result table and charts
+- `index.html`: results dashboard with before/after demo
+- `final_results_4scenarios.csv`: result table
+- `chart1_accuracy.png`, `chart2_forgetting_rate.png`, `chart3_task1_trend.png`: result charts
+- `requirements.txt`: Python dependencies
